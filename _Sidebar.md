@@ -1,1 +1,0 @@
-[Including an icon]https://github.com/phenning/templateSamples/wiki/including_an_icon
